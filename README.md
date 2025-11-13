@@ -1,12 +1,11 @@
 # BERT Diffusion - Conditional Text Generation
 
-Generate text continuations from prompts using diffusion in BERT embedding space, optimized for MacBook M1.
+Generate text continuations from prompts using diffusion in BERT embedding space.
 
 ## Features
 - **Conditional generation**: Continue text from any prompt
 - **Classifier-free guidance**: Better prompt adherence
 - **Interactive mode**: Real-time text generation
-- **M1 optimized**: Runs efficiently on Apple Silicon
 
 ## Installation
 
